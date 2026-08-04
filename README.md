@@ -2,7 +2,6 @@
 
 > Kafka inspired distributed log built from scratch in Go
 
-*(Vietnamese version: [README.md](README.md))*
 
 **GoMS** is a handbook plus codebase for learning how Kafka is designed, by rebuilding it from scratch in Go — standard library only, no existing Kafka client. Each chapter in [`docs/`](docs/) explains **one real Kafka mechanism**, then builds it right inside [`goms/`](goms/), **build-along** style: a short bit of theory leads straight into code, so every chapter ends with something runnable.
 
